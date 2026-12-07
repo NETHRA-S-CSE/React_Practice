@@ -1,0 +1,17 @@
+{
+  "students": [
+    {
+      "name": "nethra",
+      "id": "mYq3qx_j05A"
+    },
+    {
+      "name": "nandy",
+      "id": "CoadT0HhtEk"
+    },
+    {
+      "name": "sabi",
+      "id": "2Jc3j2WBNHk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
